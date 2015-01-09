@@ -1,5 +1,3 @@
-# LimeLight Wiki
-
 ####How it works:
     
     //1 A book is the structure that hosts all the data used in playback
@@ -7,6 +5,7 @@
         Book book = new Book();
         
     //2 An Act is a visual element that draws attention to a feature of the app
+
         Act act = new Act();
         act.setGraphicResID(R.drawable.arrow_up);
         act.setMessage("Step 1: Click here!!");
@@ -52,6 +51,7 @@
         Recorder.moveToChapter(Recorder.getCurrentChapter());
 
         //sets up tracking on a Book's playthrough as well as setting RecorderWindow to update along with the playthrough
+
         Recorder.play();
     
 ####Features:
