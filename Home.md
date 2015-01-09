@@ -1,5 +1,5 @@
 ####How it works:
-    
+``` java
     //1 A book is the structure that hosts all the data used in playback
     
         Book book = new Book();
@@ -54,10 +54,13 @@
 
         Recorder.play();
     
+```
+
 ####Features:
 
 If your app uses a NavigateDrawerFragment, you can hook your drawer's functions and items to LimeLight by following the example code in the setUp() method:
 
+``` java
     LimeLight.setDrawerAutomator(new com.fuzz.android.limelight.automate.DrawerAutomator() {
         @Override
         public void openDrawer() {
@@ -88,8 +91,11 @@ If your app uses a NavigateDrawerFragment, you can hook your drawer's functions 
 
     LimeLight.setDrawerList(mDrawerListView);
 
+```
+
  LimeLight requires tags be used for fragments. Just add this simple call whenever you are attributing tags to fragments.
 
+``` java
     LimeLight.addFragmentTag(tag);
 
     FragmentTransaction transaction = getSupportFragmentManager().beginTransaction();
@@ -97,3 +103,5 @@ If your app uses a NavigateDrawerFragment, you can hook your drawer's functions 
     LimeLight.addFragmentTag("example");
     transaction.setTransition(FragmentTransaction.TRANSIT_FRAGMENT_OPEN);
     transaction.commit();
+
+```
